@@ -1,57 +1,226 @@
-![logo](https://github.com/meetmodeon/meetmodeon/blob/main/Meet%20Mode%20on.png)
-<h1 align="center">Hi 👋, I'm Meet Yadav</h1>
-<h3 align="center">A passionate fullstack developer from Nepal</h3>
-
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=meetmodeon&label=Profile%20views&color=0e75b6&style=flat" alt="meetmodeon" /> </p>
-
-- 👨‍💻 All of my projects are available at [https://github.com/meetmodeon](https://github.com/meetmodeon)
-
-- 📫 How to reach me **meetyadav78692@gmail.com**
-
-- ⚡ Fun fact **Always be humble and kind to other.**
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/dev.meet_yadav" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="dev.meet_yadav" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/methal-yadav-meet-27903329a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/methal-yadav-meet-27903329a/" height="30" width="40" /></a>
-<a href="https://medium.com/@meetyadav" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@meetyadav" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/https://www.codechef.com/users/meetyadav78692" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="https://www.codechef.com/users/meetyadav78692" height="30" width="40" /></a>
+<p align="center">
+  <h1 align="center">Hi, I'm Meet Yadav 👋</h1>
+  <h3 align="center">Software Developer | Full-Stack Development | Cloud & DevOps</h3>
+  <p align="center">
+    I build, deploy, and maintain end-to-end software applications — from system design and database development to cloud deployment and production configuration.
+  </p>
+  <p align="center">
+    <a href="https://github.com/meetmodeon">
+      <img src="https://img.shields.io/badge/GitHub-meetmodeon-181717?style=for-the-badge&logo=github" alt="GitHub">
+    </a>
+    <a href="https://www.linkedin.com/in/methal-meet-yadav/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+    </a>
+  </p>
+  <p align="center">📍 Kathmandu, Nepal</p>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> 
+---
 
-<a href="https://angular.io/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular" width="40" height="40"/>
-</a>
+## 👨‍💻 About Me
 
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-</a>
+I'm a software developer who enjoys building complete software solutions and taking them from an initial idea to a deployed application. My work spans backend and frontend development, database design, containerization, cloud infrastructure, CI/CD, and production configuration.
 
-<a href="https://react.dev/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-</a>
+- Build backend applications and REST APIs with **Java and Spring Boot**.
+- Develop web applications and admin dashboards with **Angular, Next.js, and React**.
+- Design and manage relational databases using **PostgreSQL and MySQL**.
+- Containerize applications and supporting services with **Docker and Docker Compose**.
+- Deploy applications and databases on **AWS infrastructure**, including AWS Lightsail.
+- Configure Linux servers, SSH access, application environments, and deployment workflows.
+- Automate build and deployment processes using **GitHub Actions**.
+- Configure domains and DNS as part of production releases.
+- Manage PostgreSQL backup, migration, restoration, and data verification workflows.
 
-<a href="https://laravel.com/" target="_blank" rel="noreferrer">
-  <img src="https://cdn.simpleicons.org/laravel/ff2d20" alt="laravel" width="40" height="40"/>
-</a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-  <img src="https://cdn.simpleicons.org/docker/2496ed" alt="docker" width="40" height="40"/>
-</a>
+I focus on writing maintainable code, solving practical engineering problems, and delivering software that works beyond the development environment.
 
-<a href="https://docs.docker.com/get-started/overview/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/feathericons/feather/master/icons/package.svg" alt="container" width="40" height="40"/>
-</a>
+## 🧰 Technical Skills
+
+### Languages
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP">
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=meetmodeon&show_icons=true&locale=en&layout=compact" alt="meetmodeon" /></p>
+### Backend Development
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat" alt="REST APIs">
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=meetmodeon&show_icons=true&locale=en" alt="meetmodeon" /></p>
+### Frontend Development
+<p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=meetmodeon&" alt="meetmodeon" /></p>
+### Databases
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis">
+</p>
+
+### Cloud, DevOps & Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white" alt="Nginx">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
+</p>
+
+### Tools
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+</p>
+
+## 🚀 Featured Projects
+
+My projects demonstrate practical experience across full-stack development, database engineering, infrastructure, and deployment. Visit the repositories for source code, implementation details, and project documentation.
+
+### 1. Zylo — Restaurant Management SaaS
+
+A multi-tenant restaurant management platform designed to support restaurant operations through connected web applications and backend services.
+
+**Key engineering areas**
+- Backend services and REST APIs with **Java and Spring Boot**.
+- Admin dashboard with **Angular** and customer-facing application with **Next.js**.
+- PostgreSQL database design and tenant-oriented data isolation.
+- Role-based access control and application security.
+- Payment integration workflows.
+- Docker-based application and service setup.
+
+**Stack:** Java · Spring Boot · Angular · Next.js · PostgreSQL · Docker
+
+### 2. Rosewood Pharmacy — Pharmacy Management Application
+
+A full-stack pharmacy application developed through the software lifecycle, from application development and database setup to cloud deployment and domain configuration.
+
+**Key engineering areas**
+- Full-stack application development with **Next.js**.
+- PostgreSQL database setup and management.
+- Docker and Docker Compose for application and database services.
+- Deployment to an **AWS Lightsail** Linux server.
+- Server configuration, environment management, and application deployment.
+- Domain and DNS configuration.
+- PostgreSQL backup, migration, restoration, and data verification, including migration from Neon PostgreSQL to PostgreSQL hosted on AWS Lightsail.
+
+**Stack:** Next.js · PostgreSQL · Docker · AWS Lightsail · Linux · DNS · Neon
+
+### 3. Himali Herbal Tea — E-commerce Platform
+
+An e-commerce solution with customer storefront, administration, and backend services.
+
+**Key engineering areas**
+- Storefront, admin, and backend application development.
+- PostgreSQL database configuration and management.
+- Docker-based service setup and containerization.
+- Cloud deployment and production environment configuration.
+- Domain and DNS setup.
+- Delivery-service integration.
+
+**Stack:** Next.js · PostgreSQL · Docker · AWS · Linux · DNS
+
+### 4. Hospital Management System — Architecture & Development
+
+A modular hospital management system focused on structured healthcare workflows and multi-tenant architecture.
+
+**Key engineering areas**
+- Backend architecture with **Spring Boot**.
+- PostgreSQL data modeling.
+- Redis integration.
+- Tenant, hospital, branch, department, doctor, and patient domain modeling.
+- Role-based and attribute-based access-control concepts.
+
+**Stack:** Java · Spring Boot · PostgreSQL · Redis · Docker
+
+## ☁️ End-to-End Engineering Workflow
+
+I have applied an end-to-end workflow across my projects:
+
+```text
+Requirements & Planning
+          |
+          v
+System Design & Database Modeling
+          |
+          v
+Frontend + Backend Development
+          |
+          v
+API Integration & Testing
+          |
+          v
+Docker & Docker Compose
+          |
+          v
+Linux Server Configuration
+          |
+          v
+AWS Deployment
+          |
+          v
+Domain & DNS Configuration
+          |
+          v
+Database Backup, Restore & Verification
+          |
+          v
+CI/CD Automation with GitHub Actions
+```
+
+### Hands-on implementation
+
+| Engineering area | Practical work |
+|---|---|
+| Application development | Building frontend applications, backend services, and REST APIs |
+| Database engineering | PostgreSQL setup, schema management, backup, migration, restoration, and verification |
+| Containerization | Docker images, containers, networks, volumes, and Docker Compose |
+| Cloud deployment | Deploying application and database services on AWS infrastructure |
+| Linux administration | Ubuntu server configuration, SSH, environment setup, and troubleshooting |
+| CI/CD | Automating build and deployment workflows with GitHub Actions |
+| Domain management | Connecting domains and configuring DNS records |
+| Production troubleshooting | Investigating application, server, connectivity, and database issues |
+
+## 📊 GitHub Overview
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meetmodeon&show_icons=true&hide_border=true&theme=transparent" alt="Meet's GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meetmodeon&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=meetmodeon&hide_border=true&theme=transparent" alt="GitHub contribution streak">
+</p>
+
+## 🎯 Professional Focus
+
+- Building reliable backend systems with Java and Spring Boot.
+- Designing maintainable application architecture and REST APIs.
+- Improving database performance, data integrity, and application security.
+- Delivering production-ready full-stack applications.
+- Improving cloud infrastructure, deployment automation, and system reliability.
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with software engineers, development teams, and organizations building meaningful products. I'm open to software engineering opportunities and collaborative projects where I can contribute, learn, and grow.
+
+- **GitHub:** [github.com/meetmodeon](https://github.com/meetmodeon)
+- **LinkedIn:** [linkedin.com/in/methal-meet-yadav](https://www.linkedin.com/in/methal-meet-yadav/)
+
+---
+
+<p align="center">
+  <strong>Build. Deploy. Improve. Repeat. 🚀</strong>
+  <br>
+  <sub>Thanks for visiting my profile!</sub>
+</p>
