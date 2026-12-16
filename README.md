@@ -191,16 +191,6 @@ CI/CD Automation with GitHub Actions
 | Domain management | Connecting domains and configuring DNS records |
 | Production troubleshooting | Investigating application, server, connectivity, and database issues |
 
-## 📊 GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meetmodeon&show_icons=true&hide_border=true&theme=transparent" alt="Meet's GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meetmodeon&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=meetmodeon&hide_border=true&theme=transparent" alt="GitHub contribution streak">
-</p>
 
 ## 🎯 Professional Focus
 
